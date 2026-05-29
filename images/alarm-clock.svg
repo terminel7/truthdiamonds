@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 27.2.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 24 24" style="enable-background:new 0 0 24 24;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:none;stroke:url(#SVGID_1_);stroke-width:2;stroke-linecap:round;stroke-miterlimit:10;}
+	.st1{fill:url(#SVGID_00000117658325706141011780000014477352722416778898_);}
+	.st2{fill:url(#SVGID_00000071527909190033378860000007107958714702737054_);}
+</style>
+<linearGradient id="SVGID_1_" gradientUnits="userSpaceOnUse" x1="12" y1="2" x2="12" y2="22">
+	<stop  offset="0.1491" style="stop-color:#D063A5"/>
+	<stop  offset="0.4581" style="stop-color:#736BB0"/>
+	<stop  offset="0.9383" style="stop-color:#4AC7E9"/>
+</linearGradient>
+<path class="st0" d="M5,3L2,6 M22,6l-3-3 M6,19l-2,2 M18,19l2,2 M12,9v4l2,2 M12,21c2.1,0,4.2-0.8,5.7-2.3c1.5-1.5,2.3-3.5,2.3-5.7
+	s-0.8-4.2-2.3-5.7C16.2,5.8,14.1,5,12,5C9.9,5,7.8,5.8,6.3,7.3C4.8,8.8,4,10.9,4,13s0.8,4.2,2.3,5.7C7.8,20.2,9.9,21,12,21z"/>
+<g>
+	
+		<linearGradient id="SVGID_00000034079109873403042020000010928270770228682390_" gradientUnits="userSpaceOnUse" x1="-44.0709" y1="-24.6142" x2="-44.0709" y2="31.4451">
+		<stop  offset="0.1491" style="stop-color:#D063A5"/>
+		<stop  offset="0.4581" style="stop-color:#736BB0"/>
+		<stop  offset="0.9383" style="stop-color:#4AC7E9"/>
+	</linearGradient>
+	<path style="fill:url(#SVGID_00000034079109873403042020000010928270770228682390_);" d="M-15.4,3l-11-11L-43.1,8.6
+		c-0.6,0.6-1.5,0.6-2,0L-61.7-8l-11,11c-0.6,0.6-0.6,1.5,0,2l27.6,27.6c0.6,0.6,1.5,0.6,2,0L-15.4,5C-14.9,4.4-14.9,3.5-15.4,3z"/>
+	
+		<linearGradient id="SVGID_00000080920113803544577240000011662327361858254008_" gradientUnits="userSpaceOnUse" x1="-44.0708" y1="-24.6142" x2="-44.0708" y2="30.9538">
+		<stop  offset="0.1491" style="stop-color:#D063A5"/>
+		<stop  offset="0.4581" style="stop-color:#736BB0"/>
+		<stop  offset="0.9383" style="stop-color:#4AC7E9"/>
+	</linearGradient>
+	<path style="fill:url(#SVGID_00000080920113803544577240000011662327361858254008_);" d="M-26.4-8l-16.7-16.7c-0.6-0.6-1.5-0.6-2,0
+		L-61.7-8H-26.4z"/>
+</g>
+</svg>
